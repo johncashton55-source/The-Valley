@@ -1,0 +1,7 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>The Valley • The Barn • John & Steven</title>
+<link rel="stylesheet" href="style.css">
+<header><b>The Valley</b><button onclick="atlas()">Map</button><button onclick="book()">Notebook</button><button onclick="sound()" id=snd>Sound off</button><button onclick="options()">Options</button></header>
+<main><div id=art></div><div id=mist></div><div id=sky></div><div id=spots></div><div class=caption id=cap aria-live=polite></div><section id=cover><small>The Barn &nbsp; / &nbsp; Three visits</small><h1>The Valley</h1><p>We were fourteen when we started going over the hill. We called it the Tunnel. On the far side was the River. And beyond it, the Valley.</p><button class=gold id=start onclick="begin()">Take the track →</button><em>For John and Steven</em></section></main>
+<footer><button id=back onclick="reverse()">← Back</button><span id=count></span><button onclick="spots.classList.toggle('show')">Show names</button></footer>
+<dialog id=panel><div class=bar><span id=heading></span><button onclick="panel.close()">Close ×</button></div><div id=body></div></dialog>
+<script src="game.js"></script></html>
