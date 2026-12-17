@@ -1,0 +1,29 @@
+THE VALLEY — NOCTURNE & MUSICAL CUES
+18 December 2026
+
+This package supersedes the previous Nocturne-only update. It includes
+the entire Nocturne addition and the new music controls. Requires the
+existing Shadowhaven edition (or a later installed Nocturne edition).
+Extract into the repository root and overwrite game.js. Merge the
+images/ and historical/ folders without deleting their existing contents.
+
+Personal soundtrack (optional)
+1. Start the game; choose Options.
+2. Under Music and atmosphere select all five local MP3 recordings using
+   the file picker (Ctrl-click or Shift-click to select multiple files).
+   Keep the track titles in the filenames. The game matches them automatically.
+3. Choose Sound on if it is muted, then close Options.
+4. Select Original score or Ambient only at any time to switch modes.
+
+The five local tracks are Venturing Forth, Into the Mist, Crossing the River
+and Onwards, Violet's Gone, and The End Titles. They play on entering their
+groups of scenes, without looping. The original score fills the gaps.
+At the Barn at dusk and the tunnel by night, music gives way to ambience.
+On the roof an original musical passage returns after an 18-second pause.
+All recordings remain on your own computer; the browser does not upload
+them. Reloading the page requires selecting them again. No commercial
+recordings are included in the package or intended for GitHub.
+
+All earlier scene and puzzle logic checked, as well as cue selection,
+recognition of the five supplied filenames and removal of local tracks.
+Live browser playback and audible fade quality have not been verified.
