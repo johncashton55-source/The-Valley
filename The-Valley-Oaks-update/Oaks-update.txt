@@ -1,0 +1,19 @@
+THE VALLEY — THE OAKS (December 2026)
+
+Update for the existing modular GitHub game. Extract this ZIP and upload
+game.js, images/ and historical/ into the existing repository root, preserving
+the folder hierarchy. Replace game.js when asked. Do not delete existing files.
+index.html, style.css, and the Barn chapter assets remain unchanged.
+Existing browser saves remain compatible.
+
+From The Ripples, look for the path to the Old Gate. The Oaks, Oakmeadows
+and Deeping Tree follow. Examine the two carvings in the Brick Cave and compare
+them to Steven's original notebook symbols to record another (optional) discovery.
+The five existing discoveries and the original ending remain independent of this.
+
+The 1986 photographs, source notebook marks and 1991 Barn/Mt Climie photograph
+are supplied by John. The painted scenes and route between viewpoints are
+reconstructions, not survey evidence. The Deeping Tree's location on the map is
+not yet established; it appears in the visited places list instead of a pin.
+The identification of the possible Cooley's Stream railway bridge is provisional.
+The 2016 mill map and proposed tramway are held back for further research.
